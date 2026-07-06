@@ -1,0 +1,17 @@
+version: "3.3"
+services:
+  postgres:
+    image: postgres:18.3
+    restart: unless-stopped
+    container_name: my-postgres
+    environment:
+      POSTGRES_DB: expenses_db
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: himanshu
+      PGDATA: /var/lib/postgresql/data/pgdata
+    ports:
+      - "5432:5432"
+    volumes:
+      - type: bind
+        source: /tmp/postgres-data
+        target: /var/lib/postgresql/data

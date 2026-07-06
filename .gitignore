@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/.venv/
+backend/venv/
+backend/app/__pycache__/
+backend/*.py[cod]
+backend/*.py[cod]
+backend/.pytest_cache/
+
+# Build outputs
+frontend/dist/
+frontend/.vite/
+
+# Environment files
+.env
+
+backend/.env
+backend/.env.*
+
+# Editor / OS files
+.vscode/
+.DS_Store
+*.log
+
+# Docker / local data
+database/data/
